@@ -50,8 +50,8 @@
 | [JUnit Jupiter API][2]                                                  | [Eclipse Public License v2.0][3]               |
 | [WebDriverManager][33]                                                  | [Apache 2.0][34]                               |
 | [Apache HttpClient][35]                                                 | [Apache License, Version 2.0][9]               |
-| [Apache HttpComponents Core HTTP/1.1][36]                               | [Apache License, Version 2.0][9]               |
-| [Apache HttpComponents Core HTTP/2][37]                                 | [Apache License, Version 2.0][9]               |
+| [Apache HttpComponents Core HTTP/1.1][36]                               | [Apache-2.0][9]                                |
+| [Apache HttpComponents Core HTTP/2][37]                                 | [Apache-2.0][9]                                |
 | [Bouncy Castle PKIX, CMS, EAC, TSP, PKCS, OCSP, CMP, and CRMF APIs][38] | [Bouncy Castle Licence][39]                    |
 | [mockito-junit-jupiter][40]                                             | [MIT][41]                                      |
 | [JSON in Java][42]                                                      | [Public Domain][43]                            |
@@ -116,7 +116,7 @@
 [2]: https://junit.org/
 [3]: https://www.eclipse.org/legal/epl-v20.html
 [4]: https://www.exasol.com/
-[5]: https://repo1.maven.org/maven2/com/exasol/exasol-jdbc/26.2.10/exasol-jdbc-26.2.10-license.txt
+[5]: https://repo1.maven.org/maven2/com/exasol/exasol-jdbc/26.2.11/exasol-jdbc-26.2.11-license.txt
 [6]: https://docs.sonarsource.com/sonarqube-server/latest/extension-guide/developing-a-plugin/plugin-basics/sonar-scanner-maven/sonar-maven-plugin/
 [7]: http://www.gnu.org/licenses/lgpl.txt
 [8]: https://maven.apache.org/plugins/maven-toolchains-plugin/
@@ -147,8 +147,8 @@
 [33]: https://bonigarcia.dev/webdrivermanager/
 [34]: https://www.apache.org/licenses/LICENSE-2.0
 [35]: https://hc.apache.org/httpcomponents-client-5.6.x/5.6.5/httpclient5/
-[36]: https://hc.apache.org/httpcomponents-core-5.4.x/5.4.4/httpcore5/
-[37]: https://hc.apache.org/httpcomponents-core-5.4.x/5.4.4/httpcore5-h2/
+[36]: https://hc.apache.org/httpcomponents-core-5.5.x/5.5/httpcore5/
+[37]: https://hc.apache.org/httpcomponents-core-5.5.x/5.5/httpcore5-h2/
 [38]: https://www.bouncycastle.org/download/bouncy-castle-java/
 [39]: https://www.bouncycastle.org/licence.html
 [40]: https://github.com/mockito/mockito
