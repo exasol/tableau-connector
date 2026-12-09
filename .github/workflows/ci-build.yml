@@ -146,7 +146,7 @@ jobs:
       - {
         name: Project Keeper Verify,
         id: build-pk-verify,
-        run: 'mvn --batch-mode --projects . test com.exasol:project-keeper-maven-plugin:verify -DossindexSkip=true'
+        run: './mvnw --batch-mode --projects . test com.exasol:project-keeper-maven-plugin:verify -Dossindex.skip=true'
       }
       - {
         name: Generate dummy error code report,
@@ -256,7 +256,7 @@ jobs:
           java-version: '25'
           cache: "maven"
       - {
-        name: Run tests and build with Maven 17,
+        name: Run tests with next Java version,
         id: build-next-java,
         run: mvn --batch-mode clean test -Djava.version=25
       }
