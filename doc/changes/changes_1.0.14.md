@@ -55,3 +55,9 @@ This release fixes following vulnerabilities in test dependencies:
 * Updated `com.exasol:project-keeper-maven-plugin:5.8.0` to `5.8.2`
 * Updated `org.apache.maven.plugins:maven-surefire-plugin:3.6.0` to `3.6.1`
 * Updated `org.jacoco:jacoco-maven-plugin:0.8.15` to `0.8.16`
+
+### Javascript-test
+
+#### Development Dependency Updates
+
+* Updated `fast-xml-parser:^5.11.2` to `^5.12.1`
