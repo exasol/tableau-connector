@@ -32,13 +32,13 @@ abstract class TableauServerUiBaseIT {
     protected static TableauServerGUIGateway tableauServerGateway;
 
     @Container
-    protected static final ExasolContainer<? extends ExasolContainer<?>> EXASOL = new ExasolContainer<>(
-            DEFAULT_DOCKER_DB_REFERENCE)//
-                    .withCreateContainerCmdModifier(cmd -> cmd.getHostConfig().withPortBindings(List.of( //
-                            new PortBinding(Ports.Binding.bindPort(EXASOL_MAPPED_PORT), new ExposedPort(EXASOL_PORT))))) //
-                    .withExposedPorts(EXASOL_PORT) //
-                    .withRequiredServices(ExasolService.JDBC) //
-                    .withReuse(true);
+    @SuppressWarnings("resource") // Will be closed by @Container annotation
+    protected static final ExasolContainer EXASOL = new ExasolContainer(DEFAULT_DOCKER_DB_REFERENCE)
+            .withCreateContainerCmdModifier(cmd -> cmd.getHostConfig().withPortBindings(List.of(
+                    new PortBinding(Ports.Binding.bindPort(EXASOL_MAPPED_PORT), new ExposedPort(EXASOL_PORT)))))
+            .withExposedPorts(EXASOL_PORT)
+            .withRequiredServices(ExasolService.JDBC)
+            .withReuse(true);
 
     @BeforeAll
     static void beforeAll() throws UnsupportedOperationException, IOException, InterruptedException {

@@ -37,7 +37,7 @@ build:
             id: setup-node
             uses: actions/setup-node@v6
             with:
-              node-version: "24"
+              node-version: "26"
               cache: "npm"
               cache-dependency-path: "javascript-test/package-lock.json"
 
@@ -144,7 +144,7 @@ build:
           content:
             name: Project Keeper Verify
             id: build-pk-verify
-            run: mvn --batch-mode --projects . test com.exasol:project-keeper-maven-plugin:verify -DossindexSkip=true
+            run: ./mvnw --batch-mode --projects . test com.exasol:project-keeper-maven-plugin:verify -Dossindex.skip=true
 
         - action: INSERT_AFTER
           job: build-and-test
@@ -169,7 +169,7 @@ build:
           job: next-java-compatibility
           stepId: build-next-java
           content:
-            name: Run tests and build with Maven 17
+            name: Run tests with next Java version
             id: build-next-java
             run: mvn --batch-mode clean test -Djava.version=25
 
@@ -182,7 +182,7 @@ build:
             id: setup-node
             uses: actions/setup-node@v6
             with:
-              node-version: "24"
+              node-version: "26"
               cache: "npm"
               cache-dependency-path: "javascript-test/package-lock.json"
 
