@@ -31,6 +31,10 @@ This release fixes following vulnerabilities in test dependencies:
 
 ### JDBC Kerberos Setup Tests
 
+#### Runtime Dependency Updates
+
+* Updated `com.exasol:exasol-jdbc:26.2.10` to `26.2.11`
+
 #### Plugin Dependency Updates
 
 * Updated `com.exasol:error-code-crawler-maven-plugin:2.1.2` to `2.1.3`
@@ -39,6 +43,18 @@ This release fixes following vulnerabilities in test dependencies:
 * Updated `org.jacoco:jacoco-maven-plugin:0.8.15` to `0.8.16`
 
 ### Tableau Server GUI Tests
+
+#### Test Dependency Updates
+
+* Updated `com.exasol:exasol-testcontainers:8.0.2` to `9.0.1`
+* Updated `com.exasol:test-db-builder-java:4.0.3` to `5.0.0`
+* Updated `com.fasterxml.jackson.core:jackson-databind:2.22.4` to `2.23.0`
+* Updated `io.github.bonigarcia:webdrivermanager:6.4.0` to `6.4.1`
+* Updated `org.apache.httpcomponents.core5:httpcore5-h2:5.4.4` to `5.5`
+* Updated `org.apache.httpcomponents.core5:httpcore5:5.4.4` to `5.5`
+* Updated `org.bouncycastle:bcpkix-jdk18on:1.86` to `1.87`
+* Updated `org.mockito:mockito-junit-jupiter:5.24.0` to `5.25.0`
+* Updated `org.seleniumhq.selenium:selenium-java:4.51.0` to `4.54.0`
 
 #### Plugin Dependency Updates
 

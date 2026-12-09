@@ -30,7 +30,7 @@
         <dependency>
             <groupId>com.exasol</groupId>
             <artifactId>exasol-jdbc</artifactId>
-            <version>26.2.10</version>
+            <version>26.2.11</version>
             <scope>runtime</scope>
         </dependency>
     </dependencies>
